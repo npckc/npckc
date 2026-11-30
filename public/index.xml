@@ -8,8 +8,18 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-CA</language>
     <copyright>© npckc</copyright>
-    <lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://npckc.net/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Siliconera - a pet shop after dark - review</title>
+      <link>https://www.siliconera.com/review-pet-shop-after-dark-works-on-the-switch/</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+      <dc:creator>npckc</dc:creator>
+      <guid>https://npckc.net/newsletter/20261123_news/</guid>
+      
+      <description>News link</description>
+      
+    </item>
     <item>
       <title>a pet shop after dark - console release</title>
       <link>https://npckc.net/games/apetshopafterdark/</link>
@@ -118,16 +128,6 @@
       <guid>https://npckc.net/newsletter/20260510_news/</guid>
       
       <description>News link</description>
-      
-    </item>
-    <item>
-      <title>A TAVERN FOR TEA prologue comic - steam release</title>
-      <link>https://store.steampowered.com/app/4483480/A_TAVERN_FOR_TEA__Prologue_Comic/</link>
-      <pubDate>Fri, 20 Mar 2026 00:00:00 +0900</pubDate>
-      <dc:creator>npckc</dc:creator>
-      <guid>https://npckc.net/newsletter/20260320_game/</guid>
-      
-      <description>New release!</description>
       
     </item>
   </channel>
